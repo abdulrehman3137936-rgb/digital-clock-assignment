@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Digital-7', monospace;
+}
+
+body {
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Clock Box */
+.clock-container {
+    border-radius: 25px;
+    padding: 30px 50px;
+    border: 3px solid transparent;
+    background: linear-gradient(black, black) padding-box,
+                linear-gradient(90deg, #ff8a00, #ff5ea0) border-box;
+    animation: glow 2s infinite alternate;
+}
+
+/* Digital Numbers */
+.clock {
+    font-size: 90px;
+    color: #ffb6c1;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #ff7aa2;
+}
+
+/* AM PM */
+.ampm {
+    font-size: 25px;
+    margin-left: 10px;
+    vertical-align: top;
+}
+
+/* Label */
+.label {
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+/* Glow Animation */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 15px #ff5ea0;
+    }
+    to {
+        box-shadow: 0 0 30px #ff8a00;
+    }
+}
